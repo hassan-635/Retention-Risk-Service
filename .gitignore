@@ -10,4 +10,4 @@ files:
 folders:
 data/
 .ipynb_checkpoints/
-.venv/
+venv/
