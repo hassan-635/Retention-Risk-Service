@@ -1,13 +1,24 @@
-scripts:
+# scripts:
 push.bat
 
-files:
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoint
+
+
+# Environments
+venv/
+.venv/
+
+# Secrets
 .env
 .env.*
 !.env.example
 
 
-folders:
+# Dataset
 data/
-.ipynb_checkpoints/
-venv/
+
