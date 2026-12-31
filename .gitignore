@@ -1,1 +1,8 @@
+scripts:
 push.bat
+
+files:
+.env
+
+folders:
+data/
