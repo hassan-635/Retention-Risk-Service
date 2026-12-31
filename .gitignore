@@ -3,6 +3,11 @@ push.bat
 
 files:
 .env
+.env.*
+!.env.example
+
 
 folders:
 data/
+.ipynb_checkpoints/
+.venv/
